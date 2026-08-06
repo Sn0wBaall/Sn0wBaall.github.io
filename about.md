@@ -3,27 +3,27 @@ layout: page
 title: About
 ---
 
-# Hola, soy Sn0wBaall
+# Hi, I'm Sn0wBaall
 
-Estudiante de bachillerato y entusiasta de la ciberseguridad de México.
+High school student and cybersecurity enthusiast from Mexico.
 
-Me apasiona el **pentesting**, el **ricing de Linux** y crear herramientas con **Python y Bash**. Actualmente estoy construyendo laboratorios para hacking ético con Docker.
+I'm passionate about **pentesting**, **Linux ricing**, and building tools with **Python and Bash**. I'm currently building ethical hacking labs with Docker.
 
-## Lo que hago
+## What I do
 
-- **Pentesting** — laboratorios CTF y HTB writeups
+- **Pentesting** — CTF labs and HTB writeups
 - **Linux Ricing** — BSPWM + Polybar + Rofi
-- **Python & Bash** — scripts y herramientas propias
-- **Docker** — laboratorios auto-hospedados (WarLabs)
+- **Python & Bash** — my own scripts and tools
+- **Docker** — self-hosted labs (WarLabs)
 
-## Proyectos destacados
+## Featured projects
 
 
-- [WarLabs](https://github.com/Sn0wBaall/WarLabs) — plataforma de laboratorios de hacking ético con Docker
-- [Grim-Reaper](https://github.com/Sn0wBaall/Grim-Reaper) — escáner de red ARP con consulta de fabricante MAC
-- [Wardriving](https://github.com/Sn0wBaall/Wardriving) — visualizador de datos WiGLE en terminal
+- [WarLabs](https://github.com/Sn0wBaall/WarLabs) — ethical hacking lab platform with Docker
+- [Grim-Reaper](https://github.com/Sn0wBaall/Grim-Reaper) — ARP network scanner with MAC vendor lookup
+- [Wardriving](https://github.com/Sn0wBaall/Wardriving) — WiGLE data visualizer for the terminal
 
-## Contacto
+## Contact
 
 <p>
   <a href="https://github.com/Sn0wBaall" style="text-decoration:none">
