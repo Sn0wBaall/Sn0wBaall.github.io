@@ -2,6 +2,9 @@
 layout: post
 title: "Headless - HackTheBox"
 date: 2026-08-12
+description: "Full walkthrough of Headless (HTB): XSS via unsanitized headers, cookie theft, and command injection on the dashboard that leads to a reverse shell and root via a relative-path privilege escalation."
+difficulty: easy
+status: Retired
 tags:
   - htb
   - writeup

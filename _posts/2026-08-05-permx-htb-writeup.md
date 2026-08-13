@@ -2,12 +2,16 @@
 layout: post
 title: "PermX - HackTheBox"
 date: 2026-08-05
+description: "Full walkthrough of PermX (HTB): subdomain fuzzing, Chamilo LMS CVE-2023-4220 RCE to get a webshell, and privilege escalation to root through a setfacl script with a symlink to /etc/sudoers."
+difficulty: easy
+status: Retired
 tags:
   - htb
   - writeup
   - web
   - rce
   - sudo-abuse
+  - cve
 ---
 
 ### Tools

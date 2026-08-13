@@ -5,5 +5,21 @@ layout: default
 <article>
   <h2>{{ page.title }}</h2>
   <time datetime="{{ page.date | date_to_xmlschema }}" class="by-line">{{ page.date | date_to_string }}</time>
+
+  {% if page.status or page.difficulty %}
+  <p class="post-meta">
+    {% if page.status %}<span class="badge badge-{{ page.status | downcase }}">{{ page.status }}</span>{% endif %}
+    {% if page.difficulty %}<span class="badge badge-{{ page.difficulty | downcase }}">{{ page.difficulty | capitalize }} difficulty</span>{% endif %}
+  </p>
+  {% endif %}
+
+  {% if page.description %}<p class="post-description">{{ page.description }}</p>{% endif %}
+
+  {% if page.tags %}
+  <p class="post-tags">
+    {% for tag in page.tags %}<a href="{{ "/tags" | prepend: site.baseurl | replace: '//', '/' }}#{{ tag | slugify }}">#{{ tag }}</a>{% endfor %}
+  </p>
+  {% endif %}
+
   {{ content }}
 </article>

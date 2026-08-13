@@ -1,0 +1,183 @@
+/* Custom additions: theme toggle, badges, tags, light theme overrides */
+
+header {
+  position: relative;
+}
+
+/* --- Theme toggle button --- */
+
+.theme-toggle {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  cursor: pointer;
+  background: transparent;
+  color: $conifer;
+  border: 1px dashed $conifer;
+  font-family: inherit;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 12px;
+}
+
+.theme-toggle:hover {
+  background: rgba(181, 232, 83, 0.15);
+}
+
+/* --- Post badges --- */
+
+.badge {
+  display: inline-block;
+  padding: 1px 8px;
+  margin: 0 4px 4px 0;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border: 1px solid;
+  border-radius: 10px;
+  vertical-align: middle;
+}
+
+.badge-easy   { color: #b5e853; border-color: #b5e853; }
+.badge-medium { color: #f4bf75; border-color: #f4bf75; }
+.badge-hard   { color: #e06666; border-color: #e06666; }
+.badge-insane { color: #d28ee8; border-color: #d28ee8; }
+.badge-retired { color: #9a9a9a; border-color: #9a9a9a; }
+.badge-active { color: #90a959; border-color: #90a959; }
+
+.post-meta {
+  margin: 4px 0;
+}
+
+.post-description {
+  font-style: italic;
+  color: $silver-chalice;
+}
+
+/* --- Post tags --- */
+
+.post-tags {
+  margin: 4px 0 20px;
+}
+
+.post-tags a {
+  margin-right: 8px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* --- Tag filter chips (tags page) --- */
+
+.tag-group.hidden-tag {
+  display: none;
+}
+
+.tag-filter {
+  margin: 0 0 20px;
+}
+
+.tag-chip {
+  display: inline-block;
+  margin: 0 6px 6px 0;
+  padding: 3px 12px;
+  cursor: pointer;
+  background: transparent;
+  color: #63c0f5;
+  border: 1px dashed #63c0f5;
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.tag-chip:hover {
+  background: rgba(99, 192, 245, 0.12);
+}
+
+.tag-chip.active {
+  color: $conifer;
+  border-color: $conifer;
+}
+
+html.light .tag-chip {
+  color: #1f6aa5;
+  border-color: #1f6aa5;
+}
+
+html.light .tag-chip:hover {
+  background: rgba(31, 106, 165, 0.10);
+}
+
+html.light .tag-chip.active {
+  color: #4a7a1c;
+  border-color: #4a7a1c;
+}
+
+/* --- Light theme overrides --- */
+
+html.light body {
+  background: #f5f5f5;
+  color: #2e2e2e;
+}
+
+html.light header {
+  background: rgba(0, 0, 0, 0.03);
+  border-bottom-color: #4a7a1c;
+}
+
+html.light header h1,
+html.light h1,
+html.light h2,
+html.light h3,
+html.light h4,
+html.light h5,
+html.light h6 {
+  color: #4a7a1c;
+  text-shadow: none;
+}
+
+html.light header h2 {
+  color: #444;
+}
+
+html.light a {
+  color: #1f6aa5;
+  text-shadow: none;
+}
+
+html.light hr {
+  border-bottom-color: #4a7a1c;
+  color: #4a7a1c;
+}
+
+html.light th {
+  border-bottom-color: #4a7a1c;
+}
+
+html.light blockquote {
+  color: #555;
+  border-left-color: #aaa;
+}
+
+html.light .post-description {
+  color: #555;
+}
+
+html.light .theme-toggle {
+  color: #4a7a1c;
+  border-color: #4a7a1c;
+}
+
+html.light .theme-toggle:hover {
+  background: rgba(74, 122, 28, 0.12);
+}
+
+html.light .badge-easy,
+html.light .badge-active { color: #4a7a1c; border-color: #4a7a1c; }
+
+html.light .badge-medium { color: #a0662c; border-color: #a0662c; }
+
+html.light .badge-hard   { color: #b03a3a; border-color: #b03a3a; }
+
+html.light .badge-insane { color: #a13bbf; border-color: #a13bbf; }
+
+html.light .badge-retired { color: #6b6b6b; border-color: #6b6b6b; }

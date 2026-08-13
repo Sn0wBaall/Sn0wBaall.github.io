@@ -1,5 +1,14 @@
 title: Sn0wBaall
 description: "Cybersecurity student · Linux ricing · Python & Bash · HTB writeups"
+lang: en
+url: "https://sn0wbaall.github.io"
+logo: /assets/favicon.png
+social:
+  name: Sn0wBaall
+  links:
+    - https://github.com/Sn0wBaall
+    - https://www.linkedin.com/in/sinuhe-nieves-rico-267a44365/
+    - https://app.hackthebox.com/public/users/1417766
 author:
   name: "Sn0wBaall"
   email: ""
