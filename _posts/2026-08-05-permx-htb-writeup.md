@@ -5,6 +5,7 @@ date: 2026-08-05
 description: "Full walkthrough of PermX (HTB): subdomain fuzzing, Chamilo LMS CVE-2023-4220 RCE to get a webshell, and privilege escalation to root through a setfacl script with a symlink to /etc/sudoers."
 difficulty: easy
 status: Retired
+categories: [HackTheBox]
 tags:
   - htb
   - writeup
@@ -293,7 +294,7 @@ if __name__ == '__main__':
 
 And as I said before, once I had the webshell, I sent myself a reverse shell to get access to the machine.
 
-<video controls>
+<video class="embed-video file" controls>
   <source src="/assets/permx/Video1.mp4" type="video/mp4">
   Your browser doesn't support HTML5 video.
 </video>
@@ -352,7 +353,7 @@ So what I came up with is creating a symbolic link to **/etc/sudoers** so I can 
 mtz ALL=(ALL:ALL) NOPASSWD: ALL
 ```
 
-<video controls>
+<video class="embed-video file" controls>
   <source src="/assets/permx/Video2.mp4" type="video/mp4">
   Your browser doesn't support HTML5 video.
 </video>
